@@ -1,114 +1,62 @@
-&#x20;\<div align="center">
+<div align="center">
 
-# 🎮 WELCOME TO SHUBHAM'S WORLD
+<img src="./retro-banner.png" width="100%" alt="Shubham's World Retro Gaming Banner">
 
-### 👾 PLAYER 1: SHUBHAM KHUNTE
+</div>
+<div align="center">
 
-**GAME TESTER 2 | QA ENGINEER | GAMING ENTHUSIAST**
+# 🕹️ PRESS START TO EXPLORE
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:1e3a8a,100:020617&height=8](https://capsule-render.vercel.app/api?type=rect\&color=0:020617,50:1e3a8a,100:020617\&height=8)" width="100%">
+### PLAYER 1: SHUBHAM KHUNTE
 
-### 🕹️ PRESS START TO EXPLORE
+[🎮 ABOUT ME](#about-me) |
+[🏆 EXPERIENCE](#experience) |
+[⚡ SKILLS](#skills) |
+[🚀 GOALS](#goals) |
+[📩 CONTACT](#contact)
 
-\<a href="[https://shubhamkhunte.github.io/shubham-world/](https://shubhamkhunte.github.io/shubham-world/)">   \<img src="[https://img.shields.io/badge/▶\_ENTER_MY_WORLD-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/▶_ENTER_MY_WORLD-00BFFF?style=for-the-badge\&logo=googlechrome\&logoColor=white)"> \</a>
-
-\</div>
+</div>
 
 ---
 
-## 👨‍💻 PLAYER PROFILE
+## 👾 ABOUT ME
 
-Hello! I'm **Shubham Khunte**, a Game QA professional with 3 years of experience in gaming.
+Game Tester 2 at Electronic Arts (EA), with 3 years of experience in game testing across PC and console platforms.
 
-Currently working as **Game Tester 2 at Electronic Arts (EA)**.
+## 🏆 EXPERIENCE
 
-I have experience in PC and console game testing, Microsoft Xbox Compliance QA, functionality testing and defect reporting.
+**Electronic Arts (EA)**
+Game Tester 2 – Functionality Testing
 
-> My philosophy: A developer builds the game, but a tester makes sure the experience is worth playing!
+**GlobalStep**
+Microsoft Xbox Compliance QA / Test Engineer
 
-## 🎯 PLAYER STATISTICS
+## ⚡ SKILLS
 
-| Attribute          | Details            |
-| ------------------ | ------------------ |
-| 🎮 Role            | Game Tester 2      |
-| 🏢 Current Company | Electronic Arts    |
-| 💼 Experience      | 3 Years            |
-| 🕹️ Platforms      | PC, Xbox, Console  |
-| 🧪 Specialization  | Game QA & Xbox CQA |
-| 📍 Location        | Pune, India        |
-
-## 🏢 PROFESSIONAL JOURNEY
-
-### 🔵 Electronic Arts (EA)
-
-**Game Tester 2 – Functionality Testing**
-
-- Working on AAA game functionality testing.
-- Testing features and gameplay in pre-alpha development.
-- Supporting game quality validation.
-
-### 🟢 GlobalStep
-
-**Microsoft Xbox CQA / Test Engineer**
-
-- Tested multiple game titles across PC and Xbox.
-- Performed Xbox compliance and functionality testing.
-- Executed smoke, regression and functional testing.
-- Managed defects and collaborated with development teams.
-
-## 🧰 MY POWER-UPS
-
-- Manual Game Testing
 - Xbox Compliance QA / TCR
+- Manual Game Testing
 - Functional Testing
-- Smoke & Regression Testing
-- Gameplay & UI Testing
-- Bug Reporting
-- Jira
-- TestRail
-- ClickUp
+- Regression Testing
+- Jira, TestRail and ClickUp
 - Agile / Scrum
 
-## 🏆 ACHIEVEMENTS
+## 🚀 GOALS
 
-- Tested 50+ game titles.
-- Experience across PC and console platforms.
-- Recognized for outstanding bug reporting.
-- Led QA activities on assigned gaming projects.
+- Full Stack Development
+- Automation Testing
+- Modern gaming technologies
 
-## 🚀 CURRENT QUEST
+## 📩 CONTACT
 
-- Learning Full Stack Development.
-- Exploring Automation Testing.
-- Improving JavaScript skills.
-- Exploring modern development technologies.
-
-## 🌐 CONNECT WITH ME
-
-\<div align="center">
-
-\<a href="[https://github.com/shubhamkhunte](https://github.com/shubhamkhunte)">
-\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)">
-\</a>
-
-\<a href="[https://www.linkedin.com/in/shubham-khunte-9442bb357](https://www.linkedin.com/in/shubham-khunte-9442bb357)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)">
-\</a>
-
-\<a href="[https://shubhamkhunte.github.io/shubham-world/](https://shubhamkhunte.github.io/shubham-world/)">
-\<img src="[https://img.shields.io/badge/Portfolio-Visit_My_World-16a34a?style=for-the-badge&logo=googlechrome](https://img.shields.io/badge/Portfolio-Visit_My_World-16a34a?style=for-the-badge\&logo=googlechrome)">
-\</a>
-
-\</div>
+[GitHub](https://github.com/shubhamkhunte) |
+[LinkedIn](https://www.linkedin.com/in/shubham-khunte-9442bb357)
 
 ---
 
-\<div align="center">
+<div align="center">
 
-# 🕹️ GAME OVER?
+### GAME OVER? NEVER!
 
-## NEVER! LOADING THE NEXT LEVEL...
+**LOADING THE NEXT LEVEL... 🎮**
 
-**THANKS FOR VISITING MY PROFILE! 👾**
-
-\</div>
+</div>
