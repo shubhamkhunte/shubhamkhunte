@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./retro-banner.png" width="100%" alt="Shubham's World Retro Gaming Banner">
+<img src="upload.jpg" width="100%" alt="Shubham's World Retro Gaming Banner">
 
 </div>
 <div align="center">
